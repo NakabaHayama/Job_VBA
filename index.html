@@ -309,6 +309,14 @@
     @keyframes rise{ from{ transform:translateY(10px); } to{ transform:none; } }
     @keyframes glow{ 50%{ box-shadow:0 0 28px color-mix(in srgb, var(--lantern) 75%, transparent); } }
   }
+  /* アプリケーション一覧（application-list.hayama-si.org）へのリンク（2026-12-10） */
+  .bar nav a.ext{ color:var(--lantern); }
+  a.btn.en{ display:none; font-size:var(--s-1); line-height:inherit; }
+  body.show-en a.btn.en{ display:inline-flex; }
+  .hero .cta a.btn.en{ color:var(--band-ink); }
+  .more-apps{ display:flex; gap:12px; flex-wrap:wrap; margin-top:14px; }
+  .more-apps .btn{ color:var(--ink, #1A1F24); border-color:var(--lantern); font-weight:700; }
+  .featured .more-apps .btn{ color:var(--band-ink); }
 </style>
 </head>
 <body>
@@ -322,6 +330,7 @@
       <a href="#roles">福山での活動</a>
       <a href="#featured">注目のアプリ</a>
       <a href="#works">アプリ開発・マクロ</a>
+      <a class="ext" href="https://application-list.hayama-si.org/" target="_blank" rel="noopener">アプリ一覧 ↗</a>
       <a href="#career">経歴</a>
       <a href="#contact">連絡先</a>
     </nav>
@@ -338,6 +347,7 @@
       <p class="lead">50歳を前に、東京での仕事にひと区切り。暮らしを楽しみたくて、釣りがしたくて、2017年に故郷の福山へ帰ってきました。いまは地元の会社や法人で、経営者に随伴しながら、ExcelのマクロやAI（Claude Code）で現場の道具をつくっています。あとは海と、地域と、自分の暮らし。
         <span class="en" lang="en">Approaching 50, I closed the chapter of working in Tokyo and came home to Fukuyama in 2017 — to enjoy life, and to go fishing. Today I walk alongside the owners of local companies and institutions, and build tools for their day-to-day work with Excel macros and AI (Claude Code). The rest of the time belongs to the sea, the community and life.</span>
       </p>
+      <p class="cta"><a class="btn" href="https://application-list.hayama-si.org/" target="_blank" rel="noopener">アプリケーション一覧を見る ↗</a><a class="btn en" lang="en" href="https://application-list.hayama-si.org/index-en.html" target="_blank" rel="noopener">Application list (English) ↗</a></p>
     </div>
   </div>
 </div>
@@ -478,6 +488,7 @@
         <div class="sec-intro">
           <p>つくってきたアプリの中から、とくに力を入れている4つです。</p>
           <p class="en" lang="en">Four projects I have put the most into.</p>
+          <p class="more-apps"><a class="btn" href="https://application-list.hayama-si.org/" target="_blank" rel="noopener">アプリケーション一覧を見る ↗</a><a class="btn en" lang="en" href="https://application-list.hayama-si.org/index-en.html" target="_blank" rel="noopener">Application list (English) ↗</a></p>
         </div>
       </div>
 
@@ -553,6 +564,7 @@
         <div class="sec-intro">
           <p>顧問先の病院で、看護師のシフトをExcel VBAマクロで作ったのが始まりです。現在はAI開発ツール「Claude Code」を使い、スマホやタブレットから使えるWebアプリ・業務システムを開発しています。ログインや送信、価格などの最終判断は人が行い、アプリは下調べ・転記・照合を受け持つ設計を大切にしています。</p>
           <p class="en" lang="en">It began with an Excel VBA macro for nurse shifts at a hospital I advised. Today I build web apps and business systems for phones and tablets using the AI development tool Claude Code. People make the final decisions (logins, submissions, pricing); the apps handle research, transcription and reconciliation.</p>
+          <p class="more-apps"><a class="btn" href="https://application-list.hayama-si.org/" target="_blank" rel="noopener">アプリケーション一覧を見る ↗</a><a class="btn en" lang="en" href="https://application-list.hayama-si.org/index-en.html" target="_blank" rel="noopener">Application list (English) ↗</a></p>
         </div>
       </div>
 
