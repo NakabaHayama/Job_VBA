@@ -505,6 +505,7 @@
             <li><b>会議モード・共有</b>　同じ字幕をパソコンや別のスマホからも見られます。URLはLINEでそのまま送れます。<span class="en" lang="en">Meeting mode and sharing: follow the same subtitles from a PC or another phone; send the link straight through LINE.</span></li>
             <li><b>読み方つき</b>　中国語にはピンイン、日本語にはローマ字を添えられます。会話は保存して、両方の言葉でダウンロードできます。<span class="en" lang="en">With readings: pinyin for Chinese, romaji for Japanese. Conversations can be saved and downloaded in both languages.</span></li>
             <li><b>すべての源泉</b>　フランス語が好きで、すべてのアプリにフランス語の名前を付けてきました。Le Passeur は、その原点であり目標でもあるアプリです。<span class="en" lang="en">Where it all leads: I have given every app a French name, and Le Passeur is both the origin and the goal of them all.</span></li>
+            <li><b>ここから生まれたアプリ</b>　会議の通訳と議事録の Le Passeur Pro（販売中）と、外部のAIを使わずに作り直した Le Passeur de la Liberté が、ここから生まれました。<span class="en" lang="en">What grew from it: Le Passeur Pro, a meeting interpreter with minutes (now on sale), and Le Passeur de la Liberté, rebuilt to use no outside AI.</span></li>
           </ul>
         </article>
 
@@ -537,16 +538,17 @@
         </article>
 
         <article class="feat" id="f-homeai">
-          <div class="feat-top"><span class="feat-no">04</span><span class="feat-where">自宅サーバー</span><span class="feat-fr">La Mémoire — 記憶</span></div>
-          <h3>自宅で動かすAIとアプリ<br>ローカルAI開発</h3>
-          <p class="en" lang="en">AI and apps running at home — local AI development.</p>
-          <p class="lead">自宅のサーバーPCで20本ほどのアプリを常時動かし、Cloudflareを通じて安全に公開しています。さらに、社外秘の資料をChatGPTやClaudeに送らずに扱えるよう、パソコンの中だけで動くAI（Google製のGemma）の開発を進めています。</p>
-          <p class="en" lang="en">About twenty apps run around the clock on my server PC at home, published securely through Cloudflare. I am also developing AI that runs entirely on our own computers (Google's Gemma), so confidential documents never have to be sent to ChatGPT or Claude.</p>
+          <div class="feat-top"><span class="feat-no">04</span><span class="feat-where">自宅サーバー</span><span class="feat-fr">Le Nouveau Bijou・Liberté</span></div>
+          <h3>外部のAIを使わない<br>社内専用AI</h3>
+          <p class="en" lang="en">In-house AI that uses no outside AI at all.</p>
+          <p class="lead">社外秘の資料や会議の中身を、ChatGPTやClaudeに送らずに扱えるよう、AIの本体を自分のパソコンに置いて動かす仕組みをつくりました。新しいパソコンと新しいAIで、チャットも、通訳も、議事録づくりも、その中だけでできるようになりました。</p>
+          <p class="en" lang="en">So that confidential documents and meetings never have to be sent to ChatGPT or Claude, I built a setup where the AI itself runs on our own computer. With a new computer and a newer model, chat, interpreting and minutes can now all be done inside it.</p>
           <ul>
-            <li><b>社外秘を外に出さない検索チャット</b>　ローカルAIが社内の書類やデータを検索・要約します。外部のAIの力が要る質問だけは、取引先名・人名を記号に置き換えてから考えさせ、答えで元に戻します。<span class="en" lang="en">A search chat that keeps secrets in-house: the local AI searches and summarizes; only questions that need an outside AI are passed on, with customer and personal names replaced by symbols and restored in the answer.</span></li>
-            <li><b>弱点を仕組みで補う</b>　小さなAIは調べずに答えを作ってしまうことがあるため、検索の呼び出しをアプリ側が受け持ち、試験で起きた失敗ごとに対策を重ねています。<span class="en" lang="en">Engineering around weaknesses: small models can invent answers instead of looking things up, so the app handles the search calls itself, with a fix added for each failure seen in testing.</span></li>
-            <li><b>2台目のAIサーバー</b>　ノートPCをローカルAI専用のサーバーに仕立て、会社ごとに資料を混ぜずに検索できる環境を作っています。<span class="en" lang="en">A second AI server: a laptop being turned into a dedicated local-AI server that keeps each company's documents strictly separate.</span></li>
-            <li><b>ローカルAIの相棒</b>　手元のAIだけで動く、Claude Code風のコマンドライン相棒（gemma-CLI）も試作しました。<span class="en" lang="en">A local sidekick: a Claude Code-style command-line assistant (gemma-CLI) that runs on a local model alone.</span></li>
+            <li><b>社内専用のAIチャット（Le Nouveau Bijou）</b>　ChatGPTやClaudeのように、言葉で頼むだけ。名簿や表の作成、社内の書類の検索、Excelの集計、文章づくりを、質問も書類も外部のAIに送らずに行います。<span class="en" lang="en">An in-house AI chat (Le Nouveau Bijou): just ask in plain words, as with ChatGPT or Claude — building lists and tables, searching company documents, totalling spreadsheets, drafting text — with no question or file sent to an outside AI.</span></li>
+            <li><b>通訳も議事録も、外部のAIなしで（Liberté シリーズ）</b>　声の聞き取り、翻訳、会議の要約と議事録まで、すべてパソコンの中のAIで行います。会議の通訳、向かい合って話す音声翻訳、ボタン1つの同時通訳の3つがあります。<span class="en" lang="en">Interpreting and minutes with no outside AI (the Liberté series): listening, translation, meeting summaries and minutes all run on the AI inside the computer — a meeting interpreter, a face-to-face voice translator and a one-button interpreter.</span></li>
+            <li><b>人や会社の名前を、正しく書く（Carnet）</b>　通訳でいちばん間違いやすい名前の正しい表記を、1か所の名簿帳にまとめました。聞き取りの誤記を直し、訳にも正しい表記を出します。名簿に足せば、つないだすべてのアプリに届きます。<span class="en" lang="en">Names written correctly (Carnet): one book holds the correct spelling of the names an interpreter most often gets wrong. It fixes what was misheard and puts the right spelling in the translation; an entry added to the book reaches every connected app.</span></li>
+            <li><b>作業を任せられる相棒（gemma-CLI）</b>　Claude Codeのように、言葉で頼むとパソコンの中のファイルを読み、書き換え、作業を最後まで進めます。これも、パソコンの中のAIだけで動きます。<span class="en" lang="en">A sidekick you can hand work to (gemma-CLI): like Claude Code, it reads and changes files on the computer and sees the job through — again on the AI inside the computer alone.</span></li>
+            <li><b>ここまでの歩み</b>　最初につくった検索チャット La Mémoire で確かめた仕組みを引き継いでいます。自宅のサーバーでは、ほかのアプリも常時動かし、Cloudflareを通じて安全に公開しています。<span class="en" lang="en">How it got here: it builds on what was proven in La Mémoire, my first search chat. Other apps also run around the clock on the home server, published securely through Cloudflare.</span></li>
           </ul>
         </article>
       </div>
@@ -698,7 +700,7 @@
       <!-- C社 -->
       <div class="org-block">
         <div class="org-title"><h3>C社</h3><span class="kind">機械工具商社</span><span class="en inline" lang="en">Machine Tool Trading</span></div>
-        <p class="see">このほか <a href="#f-mcp">MCPサーバー</a>・<a href="#f-homeai">ローカルAI</a> は「注目のアプリ」で紹介しています。</p>
+        <p class="see">このほか <a href="#f-mcp">MCPサーバー</a>・<a href="#f-homeai">社内専用AI</a> は「注目のアプリ」で紹介しています。</p>
 
         <article class="work">
           <div class="work-head"><span class="tag app">APP</span><h4>発注残データの日々の差分チェック</h4><p class="en" lang="en">Daily Open-order Change Check</p></div>
@@ -787,7 +789,7 @@
         </article>
       </div>
 
-      <p class="stack"><b>STACK</b><span>Excel VBA</span><span>Python / Flask</span><span>SQLite</span><span>Playwright</span><span>MCP</span><span>Claude API</span><span>Gemma（ローカルAI）</span><span>Soniox（音声認識）</span><span>LINE Messaging API</span><span>Cloudflare</span></p>
+      <p class="stack"><b>STACK</b><span>Excel VBA</span><span>Python / Flask</span><span>SQLite</span><span>Playwright</span><span>MCP</span><span>Claude API</span><span>ローカルAI</span><span>Soniox（音声認識）</span><span>LINE Messaging API</span><span>Cloudflare</span></p>
     </div>
   </section>
 
@@ -875,8 +877,8 @@
         <li class="now">
           <div class="yr">NOW</div>
           <div class="ev">
-            <p>AI開発ツール「Claude Code」を使い、Webアプリや業務システムを開発しています。自前のサーバーPCで20本ほどのアプリを常時動かし、Cloudflareを通じて安全に公開・運用しています。社外に出せない資料を扱うため、パソコンの中だけで動くローカルAI（Gemma）の活用も進めています。</p>
-            <p class="en" lang="en">I develop web apps and business systems with the AI development tool Claude Code, running about twenty apps around the clock on my own server PC and publishing them securely through Cloudflare. For documents that must never leave the company, I am also putting a local AI (Gemma) that runs entirely on our own machines to work.</p>
+            <p>AI開発ツール「Claude Code」を使い、Webアプリや業務システムを開発しています。自前のサーバーPCで20本ほどのアプリを常時動かし、Cloudflareを通じて安全に公開・運用しています。社外に出せない資料や会議を扱うため、パソコンの中だけで動く社内専用AIをつくり、チャット・通訳・議事録づくりに使っています。</p>
+            <p class="en" lang="en">I develop web apps and business systems with the AI development tool Claude Code, running about twenty apps around the clock on my own server PC and publishing them securely through Cloudflare. For documents and meetings that must never leave the company, I have built an in-house AI that runs entirely on our own machines, and use it for chat, interpreting and minutes.</p>
           </div>
         </li>
       </ol>
